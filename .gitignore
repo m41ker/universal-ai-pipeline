@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Секреты
+.env
+*.env
+.env.local
+
+# Данные и БД
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+leads.csv
+universal_leads.csv
+agent_memory.db
+leads.json
+
+# Логи
+*.log
+pipeline.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Тестовые данные
+test_data/
