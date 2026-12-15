@@ -295,6 +295,7 @@ MIT License.
 
 **Михаил Игнатов**
 - 📧 ai-mikhail.pro@yandex.ru
+- 📧 Интерактивная презентация: M41ker.github.io
 - 💼 [github.com/M41ker](https://github.com/M41ker)
 
 ---

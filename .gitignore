@@ -46,3 +46,6 @@ desktop.ini
 
 # Тестовые данные
 test_data/
+
+# Страницы
+.html
