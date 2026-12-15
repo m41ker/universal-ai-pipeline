@@ -263,7 +263,7 @@ AI-инженер
 
 📧 Контакты: 
 
-email mignatovdirect@yandex.ru  
+email ai-mikhail.pro@yandex.ru  
 
 telegram i_mikhail1
 
