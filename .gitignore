@@ -1,51 +1,165 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-*.egg-info/
-dist/
-build/
-
-# Секреты
+# ===========================================
+# СЕКРЕТЫ И КОНФИГУРАЦИЯ
+# ===========================================
 .env
-*.env
 .env.local
+.env.production
+*.key
+*.pem
+*.secret
 
-# Данные и БД
-*.csv
+# ===========================================
+# ПРОКСИ-ФАЙЛЫ
+# ===========================================
+proxies.txt
+proxies_fixed.txt
+proxies_working.txt
+
+# ===========================================
+# ТЕСТОВЫЕ И ОТЛАДОЧНЫЕ СКРИПТЫ
+# ===========================================
+check_env.py
+test_proxy.py
+test_proxy_list.py
+fix_proxies.py
+test_telegram_bot.py
+test_full_pipeline.py
+test_pipeline_rag.py
+test_search.py
+test_memory.py
+test_armatura.py
+test_logistics.py
+test_stats.py
+test_*.py
+
+# ===========================================
+# ЛОГИ И ВРЕМЕННЫЕ ФАЙЛЫ
+# ===========================================
+*.log
+pipeline.log
+project_structure.txt
+*.tmp
+*.bak
+*.swp
+*~
+
+# ===========================================
+# БАЗЫ ДАННЫХ И ДАННЫЕ
+# ===========================================
+agent_memory.db
 *.db
 *.sqlite
 *.sqlite3
+
+# CSV и JSON файлы с данными
+crm_leads.csv
 leads.csv
-universal_leads.csv
-agent_memory.db
 leads.json
+universal_leads.csv
+products.txt
+product_info.txt
+data/*.json
+data/*.csv
+data/cover_letters/
 
-# Логи
-*.log
-pipeline.log
+# ===========================================
+# ВИРТУАЛЬНОЕ ОКРУЖЕНИЕ
+# ===========================================
+venv/
+ENV/
+env/
+.venv/
+venv.bak/
 
-# IDE
+# ===========================================
+# PYTHON КЭШ
+# ===========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+*.egg-link
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===========================================
+# IDE И РЕДАКТОРЫ
+# ===========================================
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.tmproj
+*.tmproject
 *.swp
 *.swo
+*~
 
-# OS
+# ===========================================
+# GIT
+# ===========================================
+.git/
+.gitignore
+.gitattributes
+
+# ===========================================
+# DOCKER
+# ===========================================
+.dockerignore
+
+# ===========================================
+# ОС
+# ===========================================
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 desktop.ini
 
-# Jupyter
-.ipynb_checkpoints/
+# ===========================================
+# KNOWLEDGE BASE (ChromaDB)
+# ===========================================
+knowledge_base/chroma_db/
+knowledge_base/*.db
 
-# Тестовые данные
-test_data/
+# ===========================================
+# МОНТИРУЕМЫЕ ПАПКИ (Docker volumes)
+# ===========================================
+knowledge_base/documents/*/
+data/
 
-# Страницы
-.html
+# ===========================================
+# СКРИПТЫ ЗАГРУЗКИ (если генерируются)
+# ===========================================
+scripts/generated_*.py
+
+# ===========================================
+# ПЕРСОНАЛЬНЫЕ ДАННЫЕ И КОНФИГИ
+# ===========================================
+config/resume.md
+!config/resume.example.md
+config/*.yaml
+!config/*.example.yaml

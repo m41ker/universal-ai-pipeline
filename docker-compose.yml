@@ -1,0 +1,44 @@
+version: "3.9"
+
+services:
+  # Основной сервис: Universal AI Pipeline
+  pipeline:
+    build: .
+    container_name: ai-pipeline
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Сохраняем базу знаний между перезапусками
+      - ./knowledge_base:/app/knowledge_base
+      # Сохраняем данные
+      - ./data:/app/data
+      # Монтируем .env (не копируем в образ — безопасность)
+      - ./.env:/app/.env:ro
+    environment:
+      - YANDEX_API_KEY=${YANDEX_API_KEY}
+      - YANDEX_FOLDER_ID=${YANDEX_FOLDER_ID}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Опционально: база данных PostgreSQL (для production)
+  # postgres:
+  #   image: postgres:15-alpine
+  #   container_name: ai-pipeline-db
+  #   restart: unless-stopped
+  #   environment:
+  #     POSTGRES_DB: pipeline
+  #     POSTGRES_USER: user
+  #     POSTGRES_PASSWORD: password
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+
+# volumes:
+#   postgres_data:

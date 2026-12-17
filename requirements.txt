@@ -1,0 +1,38 @@
+# FastAPI и сервер
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Валидация данных
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+
+# Работа с LLM
+requests>=2.31.0
+openai>=1.0.0
+
+# Конфигурация
+python-dotenv>=1.0.0
+PyYAML>=6.0
+
+# Парсинг
+playwright>=1.40.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# База данных
+SQLAlchemy>=2.0.0
+
+# RAG
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Тестирование
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Утилиты
+python-multipart>=0.0.6
+
+# Telegram Bot
+python-telegram-bot>=20.0
